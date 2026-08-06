@@ -1,0 +1,19 @@
+# Interne Analyse-/Recherche-Dateien – nicht für den öffentlichen Kunden-Ordner bestimmt
+phase1_analyse.md
+phase2_markenanalyse.md
+phase3_strategie.md
+phase4_*.md
+Dr_Haro_Eden_Rechtsanwalt_Unternehmensdossier.md
+*_Akquise.md
+docs/
+VOR-UEBERGABE-CHECKLISTE.md
+
+# Unkomprimierte Original-Referenzbilder (Duplikate der optimierten Dateien in assets/img/)
+assets/img/source/
+
+# OS-/Editor-Dateien
+.DS_Store
+Thumbs.db
+
+# Lokale Claude-Code-Sitzungsdateien
+.claude/
