@@ -391,10 +391,20 @@
 
           <div class="calendly-block" style="margin-top:24px;">
             <h3>Online-Termin anfragen</h3>
-            <p>Die Kanzlei nutzt aktuell keine öffentliche Online-Terminbuchung. Sobald ein Calendly-Zugang vorliegt, erscheint hier die Terminauswahl.</p>
-            <div class="calendly-inline-widget" role="img" aria-label="Platzhalter für die künftige Calendly-Terminbuchung">
-              Platzhalter – Calendly-Einbindung folgt nach Freigabe durch die Kanzlei
-            </div>
+            <p>Die Kanzlei nutzt aktuell keine öffentliche Online-Terminbuchung. Die Grafik unten zeigt beispielhaft, wie eine Terminauswahl aussehen könnte, sobald ein Calendly-Zugang vorliegt.</p>
+            <!--
+              Calendly-Einbindung (Platzhalter): sobald ein Calendly-Link der Kanzlei vorliegt,
+              das Skript https://assets.calendly.com/assets/external/widget.js einbinden und
+              data-url unten auf den echten Link setzen (die Vorschaugrafik darunter dann entfernen).
+              <div class="calendly-inline-widget" data-url="https://calendly.com/CALENDLY-LINK-HIER/erstgespraech"></div>
+            -->
+            <img
+              class="calendly-preview-img"
+              src="/assets/img/calendly-preview.svg"
+              alt="Beispielhafte Vorschau einer Online-Terminbuchung mit Kalenderansicht und wählbaren Uhrzeiten – noch nicht mit einem echten Calendly-Zugang verbunden"
+              width="480"
+              height="300"
+              loading="lazy">
           </div>
         </div>
 
@@ -471,7 +481,7 @@
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <img src="/assets/img/logo-eden.svg" alt="Anwalt Eden">
+        <img src="/assets/img/logo-eden-light.svg" alt="Anwalt Eden">
         <p>Dr. jur. Haro Eden, Rechtsanwalt – Wirtschaftsrecht mit unternehmerischer und internationaler Perspektive in Konstanz.</p>
       </div>
       <div class="footer-col">
